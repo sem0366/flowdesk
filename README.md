@@ -70,7 +70,32 @@ The project aims to implement:
 
 If you discover a security vulnerability, please report it privately instead of publicly sharing sensitive exploit details.
 
+
+## Disclaimer & Limitation of Liability
+
+FlowDesk is currently under development. Bugs, errors, incomplete features and unexpected behaviour may occur.
+
+By using FlowDesk, you acknowledge that:
+
+- Some features may not work as intended.
+- Information displayed by the application may be incorrect or incomplete.
+- Automations may produce unexpected results.
+- Updates may introduce bugs or compatibility issues.
+- The application is provided without a guarantee that it will always be error-free or uninterrupted.
+- Users should review their workflows and important actions before executing them.
+- Users should maintain backups of important files and data.
+
+The FlowDesk development team makes reasonable efforts to improve the application's reliability, security and functionality.
+
+To the extent permitted by applicable law, FlowDesk and its developers are not liable for indirect or consequential damages resulting from the use of the application.
+
+Nothing in this disclaimer excludes or limits liability where such exclusion or limitation is prohibited by applicable law, including mandatory consumer rights.
+
+**Use FlowDesk at your own discretion.**
+
 ## Legal
+
+
 
 FlowDesk is provided subject to its applicable terms and policies.
 
